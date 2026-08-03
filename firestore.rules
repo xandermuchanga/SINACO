@@ -1,0 +1,28 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /members/{memberId} {
+      allow read: if true;
+      allow create: if true;
+      allow update, delete: if true;
+    }
+    match /news/{newsId} {
+      allow read: if true;
+      allow write: if true;
+    }
+    match /events/{eventId} {
+      allow read: if true;
+      allow write: if true;
+    }
+    match /legislation/{docId} {
+      allow read: if true;
+      allow write: if true;
+    }
+    match /contact_messages/{msgId} {
+      allow read: if true;
+      allow create: if true;
+      allow update, delete: if true;
+    }
+  }
+}

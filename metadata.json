@@ -1,0 +1,6 @@
+{
+  "name": "SINACO - Sindicato Nacional de Condutores",
+  "description": "Website Oficial do Sindicato Nacional de Condutores de Moçambique - Defendendo os direitos, segurança e valorização dos profissionais da condução.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
